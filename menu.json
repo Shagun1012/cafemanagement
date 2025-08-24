@@ -1,0 +1,52 @@
+{
+  "Beverages": {
+    "Espresso": 80,
+    "Cappuccino": 120,
+    "Latte": 130,
+    "Americano": 110,
+    "Mocha": 140,
+    "Hot Chocolate": 150,
+    "Cold Coffee": 150,
+    "Iced Tea": 90,
+    "Green Tea": 70,
+    "Fresh Juice (Orange/Mango/Apple)": 120
+  },
+  "Snacks": {
+    "Veg Sandwich": 100,
+    "Cheese Sandwich": 120,
+    "Club Sandwich": 140,
+    "French Fries": 90,
+    "Peri Peri Fries": 110,
+    "Garlic Bread": 110,
+    "Nachos with Cheese": 130,
+    "Spring Rolls": 140,
+    "Paneer Tikka": 160
+  },
+  "Main Meals": {
+    "Margherita Pizza (Medium)": 250,
+    "Farmhouse Pizza": 300,
+    "Veggie Delight Burger": 150,
+    "Paneer Burger": 170,
+    "Veg Pasta (White Sauce)": 180,
+    "Veg Pasta (Red Sauce)": 190,
+    "Noodles": 140,
+    "Fried Rice": 150,
+    "Chole Bhature": 120,
+    "Pav Bhaji": 100
+  },
+  "Desserts": {
+    "Chocolate Cake": 150,
+    "Brownie with Ice Cream": 160,
+    "Muffin (Chocolate/Blueberry)": 80,
+    "Waffle with Maple Syrup": 140,
+    "Pancakes (3 pcs)": 150,
+    "Gulab Jamun (2 pcs)": 70,
+    "Rasmalai": 100,
+    "Ice Cream (Vanilla/Chocolate/Strawberry)": 80
+  },
+  "Extras": {
+    "Cheese Dip": 40,
+    "Extra Topping (Pizza/Burger)": 50,
+    "Whipped Cream": 30
+  }
+}
